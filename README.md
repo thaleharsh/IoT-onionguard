@@ -96,9 +96,7 @@ Controlled storage trial · hysteresis and minimum fan run time · external sens
 ## Authors
 
 - **Harsh Dhananjay Thale**
-- **Anushka Mahendra Patil**
-
-Guide: **Prof. Tejas U. Mahagaonkar**, Department of Electronics & Telecommunication Engineering, DBATU, Lonere.
+ Department of Electronics & Telecommunication Engineering, DBATU, Lonere.
 
 ## License
 
